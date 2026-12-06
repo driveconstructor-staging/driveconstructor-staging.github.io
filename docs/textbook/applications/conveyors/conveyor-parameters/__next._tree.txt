@@ -1,4 +1,7 @@
-:HL["/_next/static/chunks/1ru-dhceo6h3w.css","style"]
+:HL["/_next/static/chunks/0g-l9mgycyixn.css","style"]
 :HL["/_next/static/chunks/3gj834u5v58ps.css","style"]
-:HL["/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"docs","param":null,"prefetchHints":4128,"slots":{"children":{"name":"slug","param":{"type":"oc","key":"textbook/applications/conveyors/conveyor-parameters","siblings":[]},"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"1iSEpqtPq_rfZOs6r2Zlz"}
+:HL["/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"oc","k":"textbook/applications/conveyors/conveyor-parameters","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"docs","h":96,"c":"$Q2"}]]
+0:{"b":"UGNpSor2B3mTpUB4cKv8v","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
